@@ -5,7 +5,7 @@ from rest_framework.authtoken.views import obtain_auth_token
 
 
 router = DefaultRouter()
-router.register('categorys', CategoryViewSet, basename='categorys')
+router.register('categories', CategoryViewSet, basename='categories')
 router.register('recipes', RecipeViewSet, basename='recipes')
 router.register(r'recipes/(?P<recipe_id>\d+)/comments',
                 CommentViewSet,
